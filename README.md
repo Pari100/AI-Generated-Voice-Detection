@@ -447,18 +447,7 @@ Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for gui
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
-
-- Agasthya Bhatia (IRJET Research)
-- Researchers in voice forensics and deepfake detection
-- Open source community (scipy, numpy, React, Express)
-
-## 📧 Support
-
-For support, questions, or bug reports:
-- Open an issue on GitHub
-- Email: support@voiceauthenticator.dev
-- Documentation: [Wiki](https://github.com/yourusername/Voice-Authenticator/wiki)
+ername/Voice-Authenticator/wiki)
 
 ## 📊 Citation
 
